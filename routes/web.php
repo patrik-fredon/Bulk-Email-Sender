@@ -21,7 +21,7 @@ use App\Http\Controllers\OneTimeSenderController;
 Auth::routes();
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
-Route::get('/one/time/sender', [HomeController::class, 'oneTiemSender'])->name('one.time.sender');
+Route::get('/one/time/sender', [HomeController::class, 'excelSender'])->name('excel.sender');
 Route::get('/saved/sender', [HomeController::class, 'savedSender'])->name('saved.sender');
 
 

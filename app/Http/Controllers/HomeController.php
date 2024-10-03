@@ -32,7 +32,7 @@ class HomeController extends Controller
         return view('home', compact('total_time', 'total_sent', 'total_user', 'operations'));
     }
 
-    public function oneTiemSender(){
+    public function excelSender(){
         return view('one-time-sender');
     }
 

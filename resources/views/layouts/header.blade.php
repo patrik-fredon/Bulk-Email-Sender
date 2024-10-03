@@ -15,18 +15,22 @@
                         Dashboard</a>
                 </li>
                 <li
-                    class="nav-item {{ request()->routeIs('one.time.sender') || request()->routeIs('saved.sender') ? 'active' : '' }}">
+                    class="nav-item {{ request()->routeIs('excel.sender') || request()->routeIs('saved.sender') ? 'active' : '' }}">
                     <a href="" class="nav-link with-sub"><i class="typcn typcn-document"></i> Email Sender</a>
                     <nav class="az-menu-sub">
-                        <a href="{{ route('one.time.sender') }}" class="nav-link">One Time Sender</a>
+                        <a href="{{ route('excel.sender') }}" class="nav-link">Excel Sender</a>
                         <a href="{{ route('saved.sender') }}" class="nav-link">Saved Sender</a>
                     </nav>
+                </li>
+                <li class="nav-item">
+                    <a href="javascript:void(0);" class="nav-link">
+                        <i class=" typcn typcn-mail"></i> One Time Sender
+                    </a>
                 </li>
                 <li class="nav-item">
                     <a href="javascript:void(0);" onclick="alert('This feature is currently under construction. Please check back later.'); return false;" class="nav-link">
                         <i class="typcn typcn-chart-bar-outline"></i> Configuration
                     </a>
-                    
                 </li>
                 <li class="nav-item">
                     <a href="javascript:void(0);" onclick="alert('This feature is currently under construction. Please check back later.'); return false;" class="nav-link">
